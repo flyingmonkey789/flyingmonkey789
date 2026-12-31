@@ -6,6 +6,11 @@ I'm drawn to technology that matters, like the infrastructure that powers the in
 
 This is where I build tools that make it easier to follow and understand.
 
+**Fun Fact:** flyingmonkey789 was my first randomly generated Xbox Live gamertag back in 2009. It stuck around, and here we are.
+
+
+
+
 ## What I'm building
 
 <table>
