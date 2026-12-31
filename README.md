@@ -10,7 +10,7 @@ I'm drawn to technology that matters, like the infrastructure that powers the in
 | --- | --- | --- |
 | [**OT Wire**](https://otnewswire.com) | Collects OT security news every hour, then uses AI to filter, score, and summarize the stories that matter | [Repo](https://github.com/flyingmonkey789/ot-news-wire) |
 | [**Port 502**](https://port502.com) | Publishes free, data-driven research on the security of operational technology | [Repo](https://github.com/flyingmonkey789/port502) |
-| [**OT Security Framework Map**](https://otsecuritymap.com) | Maps OT and ICS security laws, regulations, and frameworks across 197 countries on an interactive globe | [Repo](https://github.com/flyingmonkey789/ot-frameworks-map) |
+| [**ICS Framework Map**](https://otsecuritymap.com) | Maps OT and ICS security laws, regulations, and frameworks across 197 countries on an interactive globe | [Repo](https://github.com/flyingmonkey789/ot-frameworks-map) |
 | [**Uplink**](https://networking.news) | Tracks the enterprise networking stories worth knowing each day, built on the OT Wire pipeline | [Repo](https://github.com/flyingmonkey789/uplink-news-wire) |
 
 ## Recent research
