@@ -8,11 +8,28 @@ This is where I build tools that make it easier to follow and understand.
 
 ## What I'm building
 
-| Project | What it does | Code |
-| :--- | :--- | :--- |
-| [**OT&nbsp;Wire**](https://otnewswire.com) | Collects, filters, and summarizes OT security news every hour | [Repo](https://github.com/flyingmonkey789/ot-news-wire) |
-| [**Port&nbsp;502**](https://port502.com) | Publishes free, data-driven research on OT and ICS security | [Repo](https://github.com/flyingmonkey789/port502) |
-| [**ICS&nbsp;Framework&nbsp;Map**](https://otsecuritymap.com) | Maps OT security laws and frameworks across 197 countries | [Repo](https://github.com/flyingmonkey789/ot-frameworks-map) |
+<table>
+  <tr>
+    <th align="left" width="250" height="56">Project</th>
+    <th align="left" width="1000">What it does</th>
+    <th align="left" width="100">Code</th>
+  </tr>
+  <tr>
+    <td height="56"><a href="https://otnewswire.com"><b>OT&nbsp;Wire</b></a></td>
+    <td>Collects, filters, and summarizes OT security news every hour</td>
+    <td><a href="https://github.com/flyingmonkey789/ot-news-wire">Repo</a></td>
+  </tr>
+  <tr>
+    <td height="56"><a href="https://port502.com"><b>Port&nbsp;502</b></a></td>
+    <td>Publishes free, data-driven research on OT and ICS security</td>
+    <td><a href="https://github.com/flyingmonkey789/port502">Repo</a></td>
+  </tr>
+  <tr>
+    <td height="56"><a href="https://otsecuritymap.com"><b>ICS&nbsp;Framework&nbsp;Map</b></a></td>
+    <td>Maps OT security laws and frameworks across 197 countries</td>
+    <td><a href="https://github.com/flyingmonkey789/ot-frameworks-map">Repo</a></td>
+  </tr>
+</table>
 
 ## Recent research
 
