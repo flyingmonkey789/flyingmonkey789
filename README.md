@@ -31,12 +31,6 @@ This is where I build tools that make it easier to follow and understand.
   </tr>
 </table>
 
-## Recent research
-
-- [Fix Availability in CISA ICS Advisories](https://port502.com/research/cisa-ics-fix-availability/)
-- [2026 OT Security Capital & M&A Analysis](https://port502.com/research/ot-security-capital-ma-2026/)
-- [OT Security Job Market Analysis Q4 2026](https://port502.com/research/ot-security-skills-2026/)
-- [Open-Weight AI Models in Critical Infrastructure](https://port502.com/research/open-weight-ai/)
 
 ## Find me
 
