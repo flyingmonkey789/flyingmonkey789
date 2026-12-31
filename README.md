@@ -1,6 +1,6 @@
 # Hi, I'm Kamden
 
-I'm a product and market strategist living in Raleigh, NC. I work on cyber-physical security, AI governance, and exposure management at [Axonius](https://www.axonius.com). Before that, I spent four years at Cisco on SASE, NAC, and campus switching.
+I'm a product and market strategist living in Raleigh, NC. I work on cyber-physical security, AI governance, and exposure management at [Axonius](https://www.axonius.com). Before that, I spent four years at Cisco covering SASE, NAC, and campus switching.
 
 I'm drawn to technology that matters, like the infrastructure that powers the internet and the software that keeps it secure.
 
